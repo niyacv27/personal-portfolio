@@ -1,0 +1,504 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    color: white;
+} 
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* header section */
+header{
+    width:100%;
+    height: 60px;
+    background-color: rgba(243, 234, 234, 0.768);
+    position: sticky;
+    top: 0;
+    /* ee flex nammal use aakanath parent child nu paranja reletion varubozhanu */
+    display: flex;
+    /* border-radius: 20px; */
+    justify-content: space-between;
+    align-items: center;
+    /* z index kodukunath scroll cheyumco contents nav bar nte thazhe koode vara, eth koduthilekil chilath navbar nte mukalilude povum */
+    z-index: 1;
+}
+
+/* parent child selector */
+header img{
+    width: 80px;
+    margin-top: 8px;
+}
+
+header ul{
+    display: flex;
+}
+
+header ul li{
+    list-style: none;
+    margin: 10px;
+    font-size: 15px;
+}
+
+header ul li a{
+    color: black;
+    text-decoration: none;
+   
+}
+
+header ul li a:hover{
+    border-bottom: 3px solid rgb(169, 39, 39);
+    padding: 2px 10px;
+    transition: 2s;
+}
+
+/* banner section */
+section{
+    
+    /* evide vh nu kodukunath nammal epo view cheyana page nte aa size il thane aa image nina mathi, thazhe scroll cheyth povumbo image varanda */
+    width: 100%;
+    min-height: 100vh;
+    height: auto; 
+    scroll-margin-top: 80px;
+}
+
+#banner img{
+    width: 350px;
+    height: 430px;
+    margin-top: 110px;
+    margin-bottom: 100px;
+    border-radius: 5%;      
+    object-fit: cover; 
+    border: 3px solid #6f9ece; 
+    box-shadow:
+        0 0 15px #8dcce1,
+        0 0 10px rgba(9, 175, 231, 0.5); 
+    /* evide transform rotate 180deg aayirunu munb but ath koduthal picture mouse illatha samayath 180 degree il nikullu */
+    transform: rotate(0deg);  
+    transition: 1s; 
+}
+
+#banner img:hover{
+    transform: none;
+}
+
+
+
+h1,h3{
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    margin: 20px;
+    /* text shadow(3 values + color) */
+    text-shadow: 2PX 3PX 2PX rgb(153, 140, 189) ;
+}
+
+.row{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center; 
+    
+}
+
+/* About me section */
+#about img{
+    width: 420px;
+    height: 400px;
+    margin-right: 30px;
+    border-radius: 10%;      
+    object-fit: cover; 
+    border: 2px solid #6996c9;
+}
+
+p{
+    text-align: justify;
+    margin: 40px;  
+    font-family: "Playwrite GB J", cursive;   
+}
+
+/* technologies(skills) section */
+.row1{
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: space-evenly;
+    /* flex wrap use aakanth items engane train pole varan irikyan */
+    flex-wrap: wrap;
+    row-gap: 40px;      /* vertical space */
+    column-gap: 20px;   /* horizontal space */
+    
+}
+
+
+.col1{
+    height: 130px;
+    width: 300px;
+    border: 2px solid #64b5d0; 
+    border-radius: 40px;
+    margin: 10px;
+    /* box shadow manual typing (4 values + color */
+    /* box-shadow: 3px 2px 3px 2px whitesmoke; */
+
+    /* box shadow from website , ee thazhe ulla code aa website nu direct copy paste aanu, aa content njan remove cheythu, pakaram chatgpt nu eduthind*/
+    box-shadow:
+        0 0 18px #9bbeca,
+        0 0 14px rgba(84, 181, 198, 0.5); 
+    /* evide display flex kodukanath aa box il ulla content correct center il varan */
+    display: flex;
+    align-items: center;   
+    justify-content: center;           
+
+           
+}
+
+/* projects section */
+.col2{
+    /* ee height um width um nammal copy paste cheyana html code nte height and width aayit clash varum so nammal manually kodukunath ozhivakuka */
+    /* width: 270px;
+    height: 250px; */
+
+    margin: 20px;
+}
+
+.project-img{
+    
+    width: 100%;
+    height: 200px;
+    
+    
+}
+
+.col2 p{
+    font-size: 8px;
+}
+
+/* thazhathe css  nammal imgage flip w3 school aa site nu copy paste cheyana css code aanu */
+
+.flip-box {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  border: 2px solid #f1f1f1;
+  overflow: hidden;
+  perspective: 1000px; /* Remove this if you don't want the 3D effect */
+  
+}
+
+
+/* This container is needed to position the front and back side */
+.flip-box-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+/* Do an horizontal flip when you move the mouse over the flip box container */
+.flip-box:hover .flip-box-inner {
+  transform: rotateY(180deg);
+}
+
+/* Position the front and back side */
+.flip-box-front, .flip-box-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+}
+
+/* Style the front side (fallback if image is missing) */
+.flip-box-front {
+  background-color: #bbb;
+  color: black;
+  overflow: hidden;
+}
+
+/* Style the back side */
+.flip-box-back {
+  background-color: dodgerblue;
+  color: white;
+  transform: rotateY(180deg);
+}
+
+/* services section */
+
+#service{
+    text-align: center;
+    /* ee text align center nu koduthapo image oke center lekk vannu pine .row aanu athil flex and its property koduthind so baki heading and para oke correct align aayiit vannu*/
+}
+
+.col3{
+    height: 450px;
+    width: 300px;
+    margin: 10px;
+    border: 2px solid rgb(245, 241, 241);
+    border-radius: 18px;
+    transition: 1s;
+}
+
+.col3:hover{
+  border: none;
+  box-shadow: 3px 2px 3px 2px rgb(83, 138, 222);
+}
+
+#service img{
+    width: 200px;
+    margin: 10px;
+    border-radius: 66%;
+}
+
+#service p{
+    font-size: 17px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#service h3{
+    font-family: "Roboto", sans-serif;
+}
+
+/* contact section */
+/* copied from uiverse website */
+
+/* From Uiverse.io by gharsh11032000 */ 
+.form-container {
+  width: 90%;
+  max-width: 400px;
+  background: linear-gradient(#212121, #212121) padding-box,
+              linear-gradient(145deg, transparent 35%,#e81cff, #40c9ff) border-box;
+  border: 2px solid transparent;
+  padding: 45px 50px;
+  font-size: 14px;
+  font-family: inherit;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  border-radius: 16px;
+  margin: 20px auto;
+  margin-top: 20px;
+}
+
+.form-container button:active {
+  scale: 0.95;
+}
+
+.form-container .form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-container .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.form-container .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #717171;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.form-container .form-group input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #fff;
+  font-family: inherit;
+  background-color: transparent;
+  border: 1px solid #414141;
+}
+
+.form-container .form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  resize: none;
+  color: #fff;
+  height: 96px;
+  border: 1px solid #414141;
+  background-color: transparent;
+  font-family: inherit;
+}
+
+.form-container .form-group input::placeholder {
+  opacity: 0.5;
+}
+
+.form-container .form-group input:focus {
+  outline: none;
+  border-color: #e81cff;
+}
+
+.form-container .form-group textarea:focus {
+  outline: none;
+  border-color: #e81cff;
+}
+
+.form-container .form-submit-btn {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: flex-start;
+  font-family: inherit;
+  color: #717171;
+  font-weight: 600;
+  width: 40%;
+  background: #313131;
+  border: 1px solid #414141;
+  padding: 12px 16px;
+  font-size: inherit;
+  gap: 8px;
+  margin-top: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.form-container .form-submit-btn:hover {
+  background-color: #fff;
+  border-color: #fff;
+} 
+
+
+
+
+/* media query */
+
+/* Mobile */
+
+@media (max-width: 576px){
+
+    header{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        height: auto;
+    }
+
+    header img{
+        width: 60px;
+    }
+
+    header ul{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    header ul li{
+        margin: 3px;
+        font-size: 14px;
+    }
+    #about img{
+        width: 90%;
+        max-width: 350px;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    #banner img{
+        width: 90%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .flip-box{
+    
+      max-width: 280px;
+    
+      width: 280px;
+      height: 170px;
+    }
+
+    .flip-box-back h2{
+        font-size: 18px;
+    }
+
+    .flip-box-back p{
+        font-size: 11px;
+        padding: 5px;
+    }
+
+    .project-img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+
+    
+    .row1{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .row{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    
+     #about p{
+      margin: 15px;
+      width: 90%;
+    }
+    
+
+    .col1,
+    .col3{
+        width: 90%;
+        max-width: 280px;
+    }
+
+    p{
+        margin: 15px;
+        font-size: 14px;
+    }
+
+    h1{
+        font-size: 28px;
+    }
+
+    h3{
+        font-size: 20px;
+    }
+    
+
+    .col2{
+        
+        display: flex;
+        justify-content: center;
+        width: auto;
+        margin: 10px;
+        
+    }
+
+
+
+}
+
+
+/* Tablet */
+@media (min-width: 577px) and (max-width: 992px){
+    .row{
+        flex-direction: column;
+    }
+
+    .col3{
+        width: 45%;
+    }
+}
