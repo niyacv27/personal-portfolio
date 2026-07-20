@@ -4,6 +4,7 @@
 <head>
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
    <!-- 1 Assign title of the page -->
    <title>Portfolio of Niya C V</title>
 
@@ -43,39 +44,44 @@
 
 
    <!-- header section , ee header section thott annu nookedath-->
+   
+
    <header>
+
       <img
          src="https://static.vecteezy.com/system/resources/thumbnails/019/879/186/small/user-icon-on-transparent-background-free-png.png"
-         alt="">
+         alt="Logo">
 
-      <ul>
-         <li><a href="">Home</a></li>
+      <div class="menu-toggle" id="menu-toggle">
+         ☰
+      </div>
+
+      <ul id="nav-menu">
+         <li><a href="#home">Home</a></li>
          <li><a href="#about">About</a></li>
          <li><a href="#tech">Skills</a></li>
-         <li><a href="#projects">Project</a></li>
+         <li><a href="#projects">Projects</a></li>
          <li><a href="#service">Services</a></li>
          <li><a href="#contact">Contact</a></li>
-
       </ul>
+
    </header>
 
    <!-- banner section -->
    <section id="banner">
       <div class="row">
          <div class="col">
-            <img
-               src="./photos/Niya1.png"
-               alt="">
+            <img src="./photos/Niya1.png" alt="">
          </div>
          <div class="col">
             <h3>Hi, I am NIYA C V</h3>
             <h1>MEA(R)N STACK DEVELOPER</h1>
-            
+
          </div>
       </div>
    </section>
 
-   
+
 
    <!-- About me section -->
    <section id="about" data-aos="fade-up-left">
@@ -105,9 +111,7 @@
 
          </div>
          <div class="col">
-            <img
-               src="./photos/Niya2.png"
-               alt="">
+            <img src="./photos/Niya2.png" alt="">
          </div>
       </div>
 
@@ -379,13 +383,92 @@
 
    </section>
 
+   <!-- footer section -->
+
+   <footer class="footer">
+
+      <div class="footer-container">
+
+         <!-- Left -->
+         <div class="footer-content">
+
+            <h2>Niya C V</h2>
+
+            <p>
+               MCA Graduate | Full Stack Developer |
+               Passionate about building responsive and
+               user-friendly web applications.
+            </p>
+
+         </div>
+
+         <!-- Center -->
+         <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+               <li><a href="#home">Home</a></li>
+
+               <li><a href="#about">About</a></li>
+
+               <li><a href="#projects">Projects</a></li>
+
+               <li><a href="#skills">Skills</a></li>
+
+               <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+         </div>
+
+         <!-- Right -->
+         <div class="footer-social">
+
+            <h3>Follow Me</h3>
+
+            <div class="social-icons">
+
+               <a href="#"><i class="fa-brands fa-github"></i></a>
+
+               <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+               <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+               <a href="#"><i class="fa-solid fa-envelope"></i></a>
+
+            </div>
+
+         </div>
+
+      </div>
+
+      <hr>
+
+      <div class="footer-bottom">
+
+         <p>© 2026 Niya C V. All Rights Reserved.</p>
+
+      </div>
+
+   </footer>
+
    <script>
       AOS.init({
          once: true
       });
    </script>
 
-  
+   <!-- javascript for hamburger in smaller screens -->
+   <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const navMenu = document.getElementById("nav-menu");
+
+      menuToggle.addEventListener("click", () => {
+         navMenu.classList.toggle("active");
+      });
+   </script>
 
 </body>
 
